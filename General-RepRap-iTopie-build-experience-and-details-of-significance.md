@@ -1,0 +1,13 @@
+I've assembled some highlights of the details that worked in this build.  iTopie design and docs are a few years old now and there have been changes.  Possibly, one would choose to make a CoreXY these days but for a first build and introduction, I took a more conservative approach.  I'm glad I did.  There is lots of reference material out there for this kind of build and for a newbie, there is enough to learn already in the basics.
+
+So, first order of business was the electronics.  The attraction to the RAMPS board is the community and the breakdown of the component parts.  Most are open source and you can mix and match.  Also, a big plus is the option to replace a burnt driver board without replacing the whole board (or getting into surface mount soldering).  With that, I'd chosen the Arduino DUE with a SMART RAMPS board [SMART RAMPS](https://reprap.org/wiki/SMART_RAMPS).  NOTE: The DUE board was working fine until I'd bricked it by messing with Marlin configs for Serial ports.  Had MEGA 2560's on hand and switched to using that with this board.  With some code adjustments, it works just fine, totally compatible: SMART RAMPS with either DUE or MEGA 2560 (the code is in Marlin/bugfix-2.0.x branch now, and this Marlin/iTopie400+ branch).
+
+There are mods for using TMC2209 drivers in UART mode.  There are mods for using 24V system on SMART RAMS with Arduino Due (or Mega 2560).  These mods are covered extensively but I'll show the net results here.
+
+1) (for TMC2209 UART mode) You need to get the HI/LO signal on the MS1/MS2 pins of each of four driver board plugs. After making errors etc, I ended up with some scratched out traces and jumper wires (one needed, other is a fix for something that should not be scratched out)
+
+2) For Arduino boards (some clones, this isn't needed) you need to step down the 24V supply to something more like 7-9V.  I used a buck converter for this but note on SMART RAMPS, there is a jumper labeled AM-VIN.  This is a nice point to add the step down, you unsolder the jumper pins, in the pic below, you see I'd added a bent jumper pin to the back-side in the same place, then made a dupont connector to the buck converter.  The ground pin for the buck converter is connected round to the ground pin for the stepper block on the topside.
+
+![MK1/2 and Power mods](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/SMART_RAMPS_JMPR4PWR.JPG) 
+
+ 
