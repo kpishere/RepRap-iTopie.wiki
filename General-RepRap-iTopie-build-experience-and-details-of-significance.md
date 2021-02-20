@@ -10,4 +10,55 @@ There are mods for using TMC2209 drivers in UART mode.  There are mods for using
 
 ![MK1/2 and Power mods](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/SMART_RAMPS_JMPR4PWR.JPG) 
 
- 
+3) This is an optional mod to the DUE (or MEGA 2560) - remove the power plug as its height prevents the SMART RAMPS board from seating fully.  It isn't necessary but I didn't like it like this.
+
+4) Replace the poly fuses on the SMART RAMPS board - they are rated for 16V only and can't be used in 24V system.  I'd changed them by hacking some standard connectors, soldering them in, and then wrapping them in Kapton tape.  Then, using standard auto fuses, that is very clean and simple.  It works too, I'd tried using a 7.5A fuse for the bed and that blew quickly.  You need 10A still, despite the voltage increase.
+
+![Polyfuse mod](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/SMART_RAMPS_PLYFUSE.JPG)
+
+And that is it for mods on this board.  Also note: The mosfets are the right ones for using at 3.3V logic level (some aren't) and they certainly work fine with a MEGA 2560 which runs at 5V logic level.
+
+That is it for board mods!
+
+The rest is cabling.
+
+Here is a shot of the Serial (S1) bus for the TMC drivers.  The cable has a 1KOhm resistor on the TX pin from the Arduino and the RX and TX are joined to one wire after that.
+
+![S1 Bus for TMC2209 UART mode](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/TMC_S1_BUS.JPG)
+
+There are some pin adjustments to make on BigtreeTech's TMC2209 driver boards, to make clearance room for the capacitors that are on the SMART RAMPS board and, in the end, to be sure that signals aren't crossed for the traditional MS3 pin but in this case the UART pin.
+
+![Cut DIAG and TST pins for room](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/TMC_CUTDIAG.JPG)
+
+NOTE: Depending upon how you adjust the SMART RAMPS board's wiring, you may/may-not want to cut this pin here.  I did here because in the end, I found it easier than messing with the traces on the board more, I'd already made a mistake and had to fix it.
+
+![https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/TMC_CUTUART.JPG](Cut PDN pin for UART)
+
+Then, moving on to the hot end.  Assembled as delivered.  Good enough to use as it is and the wires were all a convenient length.  This was great as I'd underestimated the scrap wire I'd had around.
+
+![Hot end assembled as delivered](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/HOTENDBLD.JPG)
+
+And a first print with all bits hanging out.  Boy what a pain it was to level this!
+
+![https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/ITOPIE_FIRSTPRINT.JPG](First print)
+
+Check out the ghetto spool holder.  Got to be real attentive with this as when it homes to MAX position, you must remove it else it all binds. Not recommended but all apart of the self-replication experience!
+
+![https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/FLMNT_HLDR_GHETTO.JPG](Ghetto spool holder)
+
+With the display case made, then the electrics case is needed as it is only a matter of time before ZAP!
+
+Making the case here, you can see how bed level is barely good enough.
+
+[Bed level for case print](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/BEDLVL_GDENUF.JPG)
+
+And with the case in place and populated, it seemed big when I'd started but here you can see, it is just big enough.  Also note the fan hole, a 40mm fan is on order to go there and yes, it needs it.  With out it, the power supply is quite warm and I did have a print with lots of retractions quit -- I suspect the driver overheated.  For a simple print, like the case, I'd had that run over 14 hours and there were no overheat issues (it was all out of the case at that point naturally).
+
+[Populated case](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/ELEC_IN_CASE.JPG)
+
+And final assembly
+
+[Final assembly](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/ELEC_COMPLETE.JPG)
+
+
+
