@@ -52,15 +52,12 @@ With the display case made, then the electrics case is needed as it is only a ma
 
 Making the case here, you can see how bed level is barely good enough.
 
-[Bed level for case print](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/BEDLVL_GDENUF.JPG)
+![Bed level for case print](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/BEDLVL_GDENUF.JPG)
 
 And with the case in place and populated, it seemed big when I'd started but here you can see, it is just big enough.  Also note the fan hole, a 40mm fan is on order to go there and yes, it needs it.  With out it, the power supply is quite warm and I did have a print with lots of retractions quit -- I suspect the driver overheated.  For a simple print, like the case, I'd had that run over 14 hours and there were no overheat issues (it was all out of the case at that point naturally).
 
-[Populated case](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/ELEC_IN_CASE.JPG)
+![Populated case](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/ELEC_IN_CASE.JPG)
 
 And final assembly
 
-[Final assembly](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/ELEC_COMPLETE.JPG)
-
-
-
+![Final assembly](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/ELEC_COMPLETE.JPG)
