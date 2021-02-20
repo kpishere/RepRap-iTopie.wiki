@@ -18,7 +18,7 @@ There are mods for using TMC2209 drivers in UART mode.  There are mods for using
 
 ![Polyfuse mod](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/SMART_RAMPS_PLYFUSE.JPG)
 
-And that is it for mods on this board.  Also note: The mosfets are the right ones for using at 3.3V logic level (some aren't) and they certainly work fine with a MEGA 2560 which runs at 5V logic level.
+And that is it for mods on this board.  Also note: The MOSFETS ([ref](https://github.com/kpishere/RepRap-iTopie/raw/dev/docs/reference/irlb8743pbf.pdf)) are the right ones for using at 3.3V logic level (some aren't) and they certainly work fine with a MEGA 2560 which runs at 5V logic level.
 
 That is it for board mods!
 
