@@ -42,11 +42,11 @@ Then, moving on to the hot end.  Assembled as delivered.  Good enough to use as 
 
 And a first print with all bits hanging out.  Boy what a pain it was to level this!
 
-![https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/ITOPIE_FIRSTPRINT.JPG](First print)
+![First print](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/ITOPIE_FIRSTPRINT.JPG)
 
-Check out the ghetto spool holder.  Got to be real attentive with this as when it homes to MAX position, you must remove it else it all binds. Not recommended but all apart of the self-replication experience!
+Check out the ghetto spool holder.  Got to be real attentive with this as when it homes to MAX position, you must remove it else it all binds. Not recommended but all apart of the self-replication experience! (A nicer moded one is in this repo.  Moded for the extra bearings that are in the hot end kit.)
 
-![https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/FLMNT_HLDR_GHETTO.JPG](Ghetto spool holder)
+![Ghetto spool holder](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/FLMNT_HLDR_GHETTO.JPG)
 
 With the display case made, then the electrics case is needed as it is only a matter of time before ZAP!
 
