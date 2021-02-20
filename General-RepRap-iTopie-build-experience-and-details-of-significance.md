@@ -10,7 +10,9 @@ There are mods for using TMC2209 drivers in UART mode.  There are mods for using
 
 ![MK1/2 and Power mods](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/SMART_RAMPS_JMPR4PWR.JPG) 
 
-3) This is an optional mod to the DUE (or MEGA 2560) - remove the power plug as its height prevents the SMART RAMPS board from seating fully.  It isn't necessary but I didn't like it like this.
+3) This is an optional mod to the DUE (or MEGA 2560) - remove the power plug as its height prevents the SMART RAMPS board from seating fully.  It isn't necessary but I didn't like it like this.  Also you see another one of those bent connectors, here on a DUE this is hardware SPI.  I had intended to use that rather than software SPI but, with my switch to MEGA 2560, the SMART RAMPS is already wired to the hardware SPI pins (it was something that was changed by Arduino on the DUE ... why?  Good question!)
+
+![DUE (or MEGA 2560) modw](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/DUE_mod_SPI_PWR.JPG)
 
 4) Replace the poly fuses on the SMART RAMPS board - they are rated for 16V only and can't be used in 24V system.  I'd changed them by hacking some standard connectors, soldering them in, and then wrapping them in Kapton tape.  Then, using standard auto fuses, that is very clean and simple.  It works too, I'd tried using a 7.5A fuse for the bed and that blew quickly.  You need 10A still, despite the voltage increase.
 
