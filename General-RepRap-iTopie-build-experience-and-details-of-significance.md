@@ -14,7 +14,7 @@ There are mods for using TMC2209 drivers in UART mode.  There are mods for using
 
 ![DUE (or MEGA 2560) modw](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/DUE_mod_SPI_PWR.JPG)
 
-4) Replace the poly fuses on the SMART RAMPS board - they are rated for 16V only and can't be used in 24V system.  I'd changed them by hacking some standard connectors, soldering them in, and then wrapping them in Kapton tape.  Then, using standard auto fuses, that is very clean and simple.  It works too, I'd tried using a 7.5A fuse for the bed and that blew quickly.  You need 10A still, despite the voltage increase.
+4) Replace the poly fuses on the SMART RAMPS board - they are rated for 16V only and can't be used in 24V system.  I'd changed them by hacking some standard connectors, soldering them in, and then wrapping them in Kapton tape.  Then, using standard auto fuses, that is very clean and simple.  Note: I'd tried using a 7.5A fuse for the bed and that blew quickly.  You still need 10A, despite the voltage increase.
 
 ![Polyfuse mod](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/SMART_RAMPS_PLYFUSE.JPG)
 
