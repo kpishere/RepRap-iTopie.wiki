@@ -58,6 +58,6 @@ And with the case in place and populated, it seemed big when I'd started but her
 
 ![Populated case](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/ELEC_IN_CASE.JPG)
 
-And final assembly
+And final assembly.  Note you can see the Z-probe mount here, it is an add on to what was there already and is in this repo.  Nothing fancy, just to get you going.  Any yes, I've already got the spooler arm installed and it works well.  Note that I did drill a hole in that and fastened it to the top of the printer.  It did clip on well without the screw but it would come off if pulled over so, yeah, don't want that.
 
 ![Final assembly](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/ELEC_COMPLETE.JPG)
