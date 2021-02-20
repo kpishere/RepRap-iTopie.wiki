@@ -4,7 +4,7 @@ So, first order of business was the electronics.  The attraction to the RAMPS bo
 
 There are mods for using TMC2209 drivers in UART mode.  There are mods for using 24V system on SMART RAMPS with Arduino Due (or Mega 2560).  These mods are covered extensively but I'll show the net results here.
 
-1) (for TMC2209 UART mode) You need to get the HI/LO signal on the MS1/MS2 pins of each of four driver board plugs. After making errors etc, I ended up with some scratched out traces and jumper wires (one needed, other is a fix for something that should not be scratched out)
+1) (for TMC2209 UART mode) You need to get the HI/LO signal on the MS1/MS2 pins of each of four driver board plugs. After making errors etc, I ended up with some scratched out traces and jumper wires (one needed, other is a fix for something that should not be scratched out) [Ref](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/SMART_RAMPS_1-4-1_SCH_I2C+Markups.jpg?raw=true)
 
 2) For Arduino boards (some clones, this isn't needed) you need to step down the 24V supply to something more like 7-9V.  I used a buck converter for this but note on SMART RAMPS, there is a jumper labeled AM-VIN.  This is a nice point to add the step down, you unsolder the jumper pins, in the pic below, you see I'd added a bent jumper pin to the back-side in the same place, then made a dupont connector to the buck converter.  The ground pin for the buck converter is connected round to the ground pin for the stepper block on the topside.
 
