@@ -2,7 +2,7 @@ I've assembled some highlights of the details that worked in this build.  iTopie
 
 So, first order of business was the electronics.  The attraction to the RAMPS board is the community and the breakdown of the component parts.  Most are open source and you can mix and match.  Also, a big plus is the option to replace a burnt driver board without replacing the whole board (or getting into surface mount soldering).  With that, I'd chosen the Arduino DUE with a SMART RAMPS board [SMART RAMPS](https://reprap.org/wiki/SMART_RAMPS).  NOTE: The DUE board was working fine until I'd bricked it by messing with Marlin configs for Serial ports.  Had MEGA 2560's on hand and switched to using that with this board.  With some code adjustments, it works just fine, totally compatible: SMART RAMPS with either DUE or MEGA 2560 (the code is in Marlin/bugfix-2.0.x branch now, and this Marlin/iTopie400+ branch).
 
-There are mods for using TMC2209 drivers in UART mode.  There are mods for using 24V system on SMART RAMS with Arduino Due (or Mega 2560).  These mods are covered extensively but I'll show the net results here.
+There are mods for using TMC2209 drivers in UART mode.  There are mods for using 24V system on SMART RAMPS with Arduino Due (or Mega 2560).  These mods are covered extensively but I'll show the net results here.
 
 1) (for TMC2209 UART mode) You need to get the HI/LO signal on the MS1/MS2 pins of each of four driver board plugs. After making errors etc, I ended up with some scratched out traces and jumper wires (one needed, other is a fix for something that should not be scratched out)
 
