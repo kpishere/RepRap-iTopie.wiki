@@ -34,7 +34,7 @@ There are some pin adjustments to make on BigtreeTech's TMC2209 driver boards, t
 
 NOTE: Depending upon how you adjust the SMART RAMPS board's wiring, you may/may-not want to cut this pin here.  I did here because in the end, I found it easier than messing with the traces on the board more, I'd already made a mistake and had to fix it.
 
-![https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/TMC_CUTUART.JPG](Cut PDN pin for UART)
+![Cut PDN pin for UART](https://github.com/kpishere/RepRap-iTopie/blob/dev/docs/build%20pictures/TMC_CUTUART.JPG)
 
 Then, moving on to the hot end.  Assembled as delivered.  Good enough to use as it is and the wires were all a convenient length.  This was great as I'd underestimated the scrap wire I'd had around.
 
